@@ -1,0 +1,36 @@
+{
+    "manifest_version": 3,
+    "name": "Meet AI Agent",
+    "version": "1.0",
+    "description": "An AI assistant that helps you during Google Meet calls.",
+    "permissions": ["activeTab", "scripting", "storage"],
+    "host_permissions": [
+        "https://meet.google.com/*",
+        "https://ruiqwee.app.n8n.cloud/webhook-test/19002974-0787-46ab-8cc0-d0e1ab6914fc"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [{
+        "matches": ["https://meet.google.com/*"],
+        "js": ["content.js"],
+        "css": ["styles.css"]
+    }],
+
+
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": "icons/icon128.png"
+    },
+    "icons": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    },
+
+    "web_accessible_resources": [{
+        "resources": ["icons/*.png"],
+        "matches": ["https://meet.google.com/*"],
+        "use_dynamic_url": true
+    }]
+}

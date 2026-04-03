@@ -1,0 +1,22 @@
+# Git Ignore
+
+# OS generated
+.DS_Store
+Thumbs.db
+*.jpg
+*.jpeg
+*.png
+*.gif
+!icons/*.png
+
+# Local development
+node_modules/
+dist/
+build/
+.env
+.gemini/
+brain/
+*.log
+temp/
+tmp/
+C:\Users\Pranav\.gemini\antigravity\brain\
